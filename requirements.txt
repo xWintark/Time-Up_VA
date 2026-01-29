@@ -1,0 +1,18 @@
+# Seguridad
+cryptography==42.0.5       # Módulos criptográficos
+argon2-cffi==23.1.0        # Hashing seguro de contraseñas y KDF (Argon2id)
+keyring==25.5.0            # Gestión segura de credenciales en el sistema operativo
+PyNaCl==1.6.1              # Conversión Ed25519 a Curve25519 para X3DH
+
+#Servidor
+#flask==3.0.3              # Servidor
+#requests==2.32.3          # Socket...
+
+# Base de Datos (SQL)
+#sqlite3 incluido en Python standard library
+
+# Interfaz Gráfica
+#tkinter incluido en Python standard library
+
+#pytest==8.3.2             # Framework de testing
+#pytest-cov==5.0.0         # Coverage para tests
